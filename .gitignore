@@ -9,3 +9,10 @@ codex-*.txt
 aulas/codex-log.txt
 referencia/*
 !referencia/dados-originais/
+
+# Material de apoio do professor (só no computador)
+PLANO*.md
+RELATORIO*.md
+aulas/
+public/aulas/
+referencia/
